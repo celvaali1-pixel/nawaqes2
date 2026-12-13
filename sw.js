@@ -1,5 +1,5 @@
-const CACHE = 'nawaqes-v17';
-const SHELL = ['./', './index.html', './5-app.js', './4-style.css', './manifest.json', './6-icon-192.png', './7-icon-512.png', './1-plex-ar-400.woff2', './2-plex-ar-600.woff2', './3-plex-ar-700.woff2'];
+const CACHE = 'nawaqes-1797162798221';
+const SHELL = ['./', './index.html', './7-app.js', './8-style.css', './11-manifest.json', './6-icon-192.png', './7-icon-512.png', './1-plex-ar-400.woff2', './2-plex-ar-600.woff2', './3-plex-ar-700.woff2'];
 
 self.addEventListener('install', (event) => {
     self.skipWaiting();
@@ -14,6 +14,7 @@ self.addEventListener('activate', (event) => {
     );
 });
 
+/* Network first for everything: never serve a stale app or a cached error page. */
 self.addEventListener('fetch', (event) => {
     const request = event.request;
     if (request.method !== 'GET') return;
