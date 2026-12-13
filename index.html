@@ -15,13 +15,12 @@
 <link rel="apple-touch-icon" href="6-icon-192.png">
 <link rel="stylesheet" href="8-style.css">
 <script>
-window.__shver='1797162798221';
+window.__shver='1797162999492';
 (function(){
   var KEY='shortages.diag.v1';
   function read(){ try{ return sessionStorage.getItem(KEY)||''; }catch(e){ return ''; } }
   function save(t){ try{ sessionStorage.setItem(KEY, String(t).slice(-1800)); }catch(e){} }
-  function frame(stack){ var out=[]; try{ out=String(stack||'').split('
-').filter(function(l){ return /app.js|index.html|style.css/.test(l); }); }catch(e){} return (out[0]||'').trim().slice(0,180); }
+  function frame(stack){ var out=[]; try{ out=String(stack||'').split('\n').filter(function(l){ return /app.js|index.html|style.css/.test(l); }); }catch(e){} return (out[0]||'').trim().slice(0,180); }
   function show(text){
     if(!text) return;
     var box=document.getElementById('sh-diag');
@@ -33,13 +32,8 @@ window.__shver='1797162798221';
     var msg='unknown';
     try{ msg = (err && err.message) ? ((err.name? err.name+': ':'')+err.message) : String(err); }catch(e){}
     var line=frame(err && err.stack);
-    var entry='['+label+'] ver '+window.__shver+'
-'+(msg||'').slice(0,320)+(line?'
-'+line:'')+'
-'+(navigator.userAgent||'').slice(0,90);
-    var next=(read()? read()+'
----
-':'')+entry;
+    var entry='['+label+'] ver '+window.__shver+'\n'+(msg||'').slice(0,320)+(line?'\n'+line:'')+'\n'+(navigator.userAgent||'').slice(0,90);
+    var next=(read()? read()+'\n---\n':'')+entry;
     save(next); show(next);
   };
   window.addEventListener('error', function(e){ window.__shdiag('error', (e && e.error) || (e && e.message)); });
