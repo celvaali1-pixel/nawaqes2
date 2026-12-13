@@ -3431,7 +3431,7 @@
       i.length !== 0 && e.push({ event: t, listeners: i });
     }
     var Kh = /\r\n?/g,
-      Yh = / |�/g;
+      Yh = /�|�/g;
     function kc(e) {
       return (typeof e == "string" ? e : "" + e)
         .replace(
