@@ -3,42 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>نواقص الصيدلية</title>
-<meta name="description" content="لستة نواقص الصيدلية: ضيف الصنف، علّمه لما يتطلب، وعلّمه لما يوصل.">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f3ef">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14100f">
+<title>صيدلية صالح الجديدة</title>
+<meta name="description" content="نواقص ومخزون صيدلية صالح الجديدة، محفوظة على تليفونك.">
+<meta name="theme-color" content="#0E6B4F">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="النواقص">
+<meta name="apple-mobile-web-app-title" content="صيدلية صالح">
 <link rel="manifest" href="11-manifest.json">
 <link rel="icon" type="image/png" href="6-icon-192.png">
 <link rel="apple-touch-icon" href="6-icon-192.png">
 <link rel="stylesheet" href="8-style.css">
 <script>
-window.__shver='1797338835273';
+window.__shver='1797375863133';
 (function(){
   var KEY='shortages.diag.v1';
-  function read(){ try{ return sessionStorage.getItem(KEY)||''; }catch(e){ return ''; } }
-  function save(t){ try{ sessionStorage.setItem(KEY, String(t).slice(-1800)); }catch(e){} }
-  function frame(stack){ var out=[]; try{ out=String(stack||'').split('\n').filter(function(l){ return /app.js|index.html|style.css/.test(l); }); }catch(e){} return (out[0]||'').trim().slice(0,180); }
-  function show(text){
-    if(!text) return;
-    var box=document.getElementById('sh-diag');
-    if(!box){ box=document.createElement('div'); box.id='sh-diag'; box.setAttribute('dir','ltr'); (document.body||document.documentElement).appendChild(box); }
-    box.setAttribute('style','position:fixed;left:0;right:0;bottom:0;z-index:2147483647;max-height:52vh;overflow:auto;background:#1b1a17;color:#f6f2ea;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;padding:8px 10px;border-top:2px solid #B4452F;white-space:pre-wrap;word-break:break-word;text-align:left;direction:ltr;-webkit-user-select:text;user-select:text');
-    box.textContent=text;
-  }
+  function frame(stack){ var out=[]; try{ out=String(stack||'').split('\n').filter(function(l){ return /app\.js|index\.html|style\.css/.test(l); }); }catch(e){} return (out[0]||'').trim().slice(0,180); }
   window.__shdiag=function(label,err){
     var msg='unknown';
-    try{ msg = (err && err.message) ? ((err.name? err.name+': ':'')+err.message) : String(err); }catch(e){}
-    var line=frame(err && err.stack);
-    var entry='['+label+'] ver '+window.__shver+'\n'+(msg||'').slice(0,320)+(line?'\n'+line:'')+'\n'+(navigator.userAgent||'').slice(0,90);
-    var next=(read()? read()+'\n---\n':'')+entry;
-    save(next); show(next);
+    try{ msg=(err&&err.message)?((err.name?err.name+': ':'')+err.message):String(err); }catch(e){}
+    var entry='['+label+'] ver '+window.__shver+'\n'+(msg||'').slice(0,320)+'\n'+frame(err&&err.stack);
+    try{ sessionStorage.setItem(KEY, entry); }catch(e){}
+    try{ console.error(entry); }catch(e){}
   };
-  window.addEventListener('error', function(e){ window.__shdiag('error', (e && e.error) || (e && e.message)); });
-  window.addEventListener('unhandledrejection', function(e){ window.__shdiag('promise', e && e.reason); });
-  document.addEventListener('DOMContentLoaded', function(){ show(read()); });
+  window.addEventListener('error', function(e){ window.__shdiag('error',(e&&e.error)||(e&&e.message)); });
+  window.addEventListener('unhandledrejection', function(e){ window.__shdiag('promise', e&&e.reason); });
 })();
 </script>
 </head>
