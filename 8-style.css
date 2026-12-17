@@ -887,3 +887,61 @@ button { -webkit-tap-highlight-color: transparent; }
 /* v59c: keep the × glyph small but give it a 44px tap area */
 .line-x { position: relative; }
 .line-x::after { content: ""; position: absolute; inset: -11px; }
+
+/* v60: dark theme comfort pass (light theme untouched) */
+:root[data-theme="dark"] {
+  --bg: #15181A;
+  --card: #1F2427;
+  --ink: #E6EBE8;
+  --ink2: #A7B0AC;
+  --ink3: #7E8783;
+  --line: #2A3134;
+  --line-strong: #3A4348;
+  --accent: #3FAE86;
+  --accent-press: #348F6D;
+  --on-accent: #0C1B15;
+  --accent-soft: #223330;
+  --fill: #2C7F5E;
+  --on-fill: #F4F1EA;
+  --money: #E0B375;
+  --danger: #E1907A;
+  --warm-bg: #33241E;
+  --warm-ink: #F0B394;
+  --field: #242A2D;
+  --field-2: #2A3134;
+  --chip-bg: #2A3134;
+  --toast-bg: #E6EBE8;
+  --toast-ink: #15181A;
+  --toast-link: #0E6B4F;
+  --aged-bg: #23282A;
+  --aged-line: #38423F;
+  --urgent-bg: #2A2320;
+  --urgent-line: #4A3A31;
+  --warn-ink: #E8A085;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 8px 20px rgba(0, 0, 0, .30);
+}
+:root[data-theme="dark"] .sellbar-go,
+:root[data-theme="dark"] .sheet-primary,
+:root[data-theme="dark"] .cart-go,
+:root[data-theme="dark"] .empty-btn,
+:root[data-theme="dark"] .crash-btn,
+:root[data-theme="dark"] .file-button-primary,
+:root[data-theme="dark"] .chip.chip-on,
+:root[data-theme="dark"] .voice-on,
+:root[data-theme="dark"] .check-on,
+:root[data-theme="dark"] .line-keep.on {
+  background: var(--fill);
+  border-color: var(--fill);
+  color: var(--on-fill);
+}
+:root[data-theme="dark"] .sellbar-go { box-shadow: 0 6px 16px rgba(0, 0, 0, .35); }
+:root[data-theme="dark"] .sheet-primary { box-shadow: 0 6px 16px rgba(0, 0, 0, .35); }
+:root[data-theme="dark"] .sale-line-inline,
+:root[data-theme="dark"] .row,
+:root[data-theme="dark"] .sell-field .sheet-input,
+:root[data-theme="dark"] .line-row .sale-price,
+:root[data-theme="dark"] .bottom-nav,
+:root[data-theme="dark"] .sell-bar .sellbar-sum { border-color: var(--line); }
+:root[data-theme="dark"] .sellbar-sum,
+:root[data-theme="dark"] .sellbar-ret { background: var(--card); border-color: var(--line-strong); }
+:root[data-theme="dark"] .sale-line-inline { background: var(--card); }
