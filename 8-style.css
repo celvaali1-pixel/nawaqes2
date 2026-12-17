@@ -994,3 +994,22 @@ button { -webkit-tap-highlight-color: transparent; }
 .count-quiet { display: flex; align-items: center; justify-content: center; gap: 0; margin: 2px 0 0; }
 .count-quiet-btn { border: 0; background: none; padding: 0 12px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink2); }
 .count-quiet-btn + .count-quiet-btn { border-inline-start: 1px solid var(--line); }
+
+/* v62: الباركود — رد على كل قراية، وربط مرة واحدة */
+.scan-toast {
+  position: fixed; left: 12px; right: 12px; bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  z-index: 60; padding: 10px 14px; border-radius: 14px;
+  background: var(--toast-bg); color: var(--toast-ink);
+  font: inherit; font-size: 13.5px; font-weight: 700; text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .22);
+}
+.link-list { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; max-height: 46vh; overflow: auto; }
+.link-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  width: 100%; min-height: 48px; padding: 8px 12px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--card);
+  color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; text-align: start;
+}
+.link-row:active { background: var(--field-2); }
+.link-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.link-have { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--ink2); }
