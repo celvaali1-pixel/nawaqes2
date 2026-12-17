@@ -589,3 +589,6 @@ button { -webkit-tap-highlight-color: transparent; }
 .cash-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; }
 .cash-big { font-size: 22px; font-weight: 800; }
 .sale-keep-note { margin: 4px 0 0; }
+.sheet-cart { display: flex; flex-direction: column; }
+.sheet-cart .cart-lines { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.sheet-cart .sheet-title, .sheet-cart .sale-total, .sheet-cart .sheet-primary, .sheet-cart .sheet-ghost, .sheet-cart .hint { flex: 0 0 auto; }
