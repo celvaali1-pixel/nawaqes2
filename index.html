@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صيدلية صالح الجديدة</title>
+<meta name="description" content="نواقص ومخزون صيدلية صالح الجديدة، محفوظة على تليفونك.">
+<meta name="theme-color" content="#0E6B4F">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="صيدلية صالح">
+<link rel="manifest" href="11-manifest.json">
+<link rel="icon" type="image/png" href="6-icon-192.png">
+<link rel="apple-touch-icon" href="6-icon-192.png">
+<link rel="stylesheet" href="8-style.css">
+<script>
+window.__shver='1797517833876';
+(function(){
+  var KEY='shortages.diag.v1';
+  function frame(stack){ var out=[]; try{ out=String(stack||'').split('\n').filter(function(l){ return /app\.js|index\.html|style\.css/.test(l); }); }catch(e){} return (out[0]||'').trim().slice(0,180); }
+  window.__shdiag=function(label,err){
+    var msg='unknown';
+    try{ msg=(err&&err.message)?((err.name?err.name+': ':'')+err.message):String(err); }catch(e){}
+    var entry='['+label+'] ver '+window.__shver+'\n'+(msg||'').slice(0,320)+'\n'+frame(err&&err.stack);
+    try{ sessionStorage.setItem(KEY, entry); }catch(e){}
+    try{ console.error(entry); }catch(e){}
+  };
+  window.addEventListener('error', function(e){ window.__shdiag('error',(e&&e.error)||(e&&e.message)); });
+  window.addEventListener('unhandledrejection', function(e){ window.__shdiag('promise', e&&e.reason); });
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script src="7-app.js"></script>
+</body>
+</html>
