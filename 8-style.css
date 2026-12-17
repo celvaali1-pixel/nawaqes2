@@ -945,3 +945,52 @@ button { -webkit-tap-highlight-color: transparent; }
 :root[data-theme="dark"] .sellbar-sum,
 :root[data-theme="dark"] .sellbar-ret { background: var(--card); border-color: var(--line-strong); }
 :root[data-theme="dark"] .sale-line-inline { background: var(--card); }
+
+/* v61: النواقص — صف مضغوط وأقسام */
+.nq-search { margin: 2px 0 2px; }
+.nq-sec { margin: 0; }
+.nq-sec-head {
+  display: flex; align-items: baseline; justify-content: flex-start; gap: 7px;
+  margin: 12px 4px 6px; padding: 0; font: inherit; font-size: 13px; font-weight: 700; color: var(--ink2);
+}
+.nq-sec-head b { font-size: 12px; font-weight: 700; color: var(--ink3); }
+.nq-list { list-style: none; margin: 0; padding: 0; }
+.nq-row {
+  display: flex; align-items: center; gap: 10px; min-height: 48px;
+  margin: 0 0 6px; padding: 6px 12px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+}
+.nq-row:active { background: var(--field-2); }
+.nq-body { display: block; flex: 1 1 auto; min-width: 0; text-align: start; }
+.nq-name {
+  display: block; font-size: 15px; font-weight: 700; line-height: 1.2; color: var(--ink);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.nq-tag { margin-inline-start: 6px; font-size: 11px; font-weight: 700; color: var(--ink3); }
+.nq-sub {
+  display: block; margin-top: 2px; font-size: 12px; line-height: 1.2; color: var(--ink2);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.nq-mark { flex: 0 0 auto; width: 14px; height: 14px; border-radius: 50%; }
+.nq-mark-needed { border: 2px solid var(--ink3); }
+.nq-late .nq-mark-needed { border-color: var(--warn-ink); }
+.nq-mark-ordered { background: var(--accent); }
+.nq-late .nq-sub { color: var(--warn-ink); opacity: .9; }
+.nq-order {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; min-height: 48px; margin: 0 0 6px; padding: 6px 12px;
+  border: 1px solid var(--line-strong); border-radius: 14px; background: var(--field);
+  color: var(--ink); font: inherit; font-size: 14px; font-weight: 700;
+}
+.nq-chev { color: var(--ink3); font-size: 17px; line-height: 1; }
+:root[data-theme="dark"] .add-btn { background: var(--fill); color: var(--on-fill); }
+:root[data-theme="dark"] .add-btn:active { background: var(--accent-press); }
+
+/* v61 fixes: near-miss chip on one line, count sheet quiet row */
+.chips-inline .chip { max-width: 100%; min-width: 0; }
+.sug-chip { display: inline-flex; align-items: baseline; min-width: 0; max-width: 100%; }
+.sug-chip-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sug-chip-have { flex: 0 0 auto; white-space: nowrap; }
+.count-quiet { display: flex; align-items: center; justify-content: center; gap: 0; margin: 2px 0 0; }
+.count-quiet-btn { border: 0; background: none; padding: 0 12px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink2); }
+.count-quiet-btn + .count-quiet-btn { border-inline-start: 1px solid var(--line); }
