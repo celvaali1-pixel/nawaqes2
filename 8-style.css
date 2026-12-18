@@ -1075,3 +1075,9 @@ button { -webkit-tap-highlight-color: transparent; }
 .line-photo { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 7px; object-fit: cover; margin-inline-end: 6px; }
 .menu-group { margin: 10px 4px 2px; font-size: 11.5px; font-weight: 800; letter-spacing: .2px; color: var(--ink3); }
 .menu-group:first-of-type { margin-top: 2px; }
+
+.backup-due { color: var(--warn-ink); font-weight: 700; }
+.backup-done { color: var(--accent); font-weight: 700; }
+.backup-dl { margin-top: 2px; }
+
+.backup-note { color: var(--ink2); font-weight: 700; }
