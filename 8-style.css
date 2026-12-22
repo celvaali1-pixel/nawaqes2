@@ -1171,3 +1171,22 @@ button { -webkit-tap-highlight-color: transparent; }
 .nq-row-sel { padding-inline-start: 8px; }
 .nq-row-on { border-color: var(--accent); background: var(--field); }
 .toast-list { list-style: none; margin: 0 0 10px; padding: 0; }
+
+/* v97: ابعت صنف صنف */
+.wa-list { max-height: 46vh; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin: 0 0 10px; padding: 2px; }
+.wa-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  min-height: 52px; padding: 10px 12px; text-align: start;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+  font: inherit; font-size: 15px; color: var(--ink);
+}
+.wa-row:active { background: var(--field-2); }
+.wa-row-next { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.wa-row-on { opacity: .5; }
+.wa-row-name { flex: 1 1 auto; font-weight: 700; overflow-wrap: anywhere; }
+.wa-row-go {
+  flex: 0 0 auto; padding: 7px 14px; border-radius: 11px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 13.5px; font-weight: 800;
+}
+.wa-row-on .wa-row-go { color: var(--ink3); }
